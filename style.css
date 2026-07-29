@@ -1,0 +1,54 @@
+
+h2{
+    color:brown;
+}
+p{
+    color:purple;
+}
+button{
+    color:plum;
+}
+body{
+    background-color: black;
+}
+.click-btn{
+    color:yellow
+    background-color- blueviolet
+}
+/* color system  */
+/* rgb  */
+/* R = red, G = green, B = blue  */
+/* range = 0 to 255 for color  */
+ /* Agar red color form krna h to range red ko 255 grenn ko 0 and blue ko zero  */
+ /* example :  */
+ .register-btn{
+    color:wheat;
+    background-color: rgb(255, 0,0);
+ }
+
+ /* hexa decimal  */
+ /* range [00-ff] */
+ /* binary mein likha jata hai */
+ /* exxample red - #ff0000 it means red color  */
+ body{
+    background-color: #0f0d0d;
+ }
+ /* selector  */
+ /* 1 universal selector- *{} , here * = asterisk */
+ /* 2 element selector- it has highest priority */
+ /* example - h1{ */
+    /* color:grey; */
+ /* } */
+ /* 3 unique name selector - we can give individual unit a unique id and set a color  */
+ /* example:-  */
+
+ #ISHITAONE{
+    color: blue;
+ }
+#ISHITATWO{
+    color:yellowgreen;
+}
+#YT{
+    color:white;
+    background-color:goldenrod;
+}
